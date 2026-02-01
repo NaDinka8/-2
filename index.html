@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой профиль</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="main-header">
+            <h1>Личная карточка ученика</h1>
+        </header>
+
+        <main>
+          <table class="profile-table">
+            <tr class="main-row"> 
+                <td class="photo-cell">
+                    <div class="photo-wrapper">
+                        <img src="material/maxresdefault.jpg" alt="Фото профиля">
+                    </div>
+                    <div class="name-text">
+                        <a href="material/Noize MC - Сохрани мою речь.mp4" target="_blank" class="name-link">Надежда Вадимовна</a>
+                    </div>
+                </td>
+                
+                <td class="info-cell">
+                    <div class="info-block">
+                        <div class="section-title">📅 Дата рождения</div>
+                        <div id="birthday-click" class="info-data">14 августа 2012 года</div>
+                        <audio id="birthday-audio" src="material/Весёлый акустический тост.mp3"></audio>
+                    </div>
+
+                    <div class="info-block">
+                        <div class="section-title">🕒 Мой график</div>
+                        <a href="TimeTable1.html" class="link-button">📅 Расписание занятий</a>
+                    </div>
+
+                    <div class="info-block">
+                        <div class="section-title">🎨 Любимые цвета</div>
+                        <ul class="custom-list">
+                            <li>Черный</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-block">
+                        <div class="section-title">💻 Мои навыки в програмировании</div>
+                        <ol class="custom-list">
+                            <li>HTML (знаю теги)</li>
+                            <li>CSS (учу стили)</li>
+                            <li>Делаю таблицы в VS Code</li>
+                        </ol>
+                    </div>
+
+                    <div class="info-block">
+                        <div class="section-title">🎮 Мои хобби</div>
+                        <ul class="custom-list">
+                            <li>Слушаю музыку</li>
+                            <li>Играю на гитаре</li>
+                            <li>Прохождение сюжетных и хоррор игр</li>
+                        </ul>
+                    </div>
+                     <div class="info-block">
+                        <div class="section-title">🎶 Любимые песни</div>
+                        <ol class="custom-list">
+                            <li><a href="material/Noize MC - Make some Noize.mp4">Noize MC - Make some Noize</a></li>
+                            <li><a href="material/Noize MC - Выдыхай.mp4">Noize MC - Выдыхай</a></li>
+                            <li><a href="material/Noize MC - На марсе классно.mp4">Noize MC - На марсе классно</a></li>
+                        </ol>
+                    </div>
+                </td>
+            </tr> 
+          </table>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
